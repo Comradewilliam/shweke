@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DHARURA</string>
+    <string name="widget_description">Double-tap emergency SOS alert widget (100% offline SMS + GPS)</string>
+    <string name="widget_idle_title">DHARURA SOS</string>
+    <string name="widget_idle_subtitle">Tap twice to alert</string>
+    <string name="widget_armed_title">TAP AGAIN</string>
+    <string name="widget_armed_subtitle">Confirm SOS (3s)</string>
+    <string name="widget_unconfigured_subtitle">Tap to add contacts</string>
+    <string name="notification_channel_name">DHARURA Emergency Dispatch</string>
+    <string name="notification_channel_desc">Shows live status while acquiring offline GPS and sending emergency SMS alerts.</string>
+    <string name="notification_title_live">DHARURA Emergency Active</string>
+    <string name="notification_title_dryrun">DHARURA Dry-Run Test Active</string>
+    <string name="notification_text_locating">Alert dispatched. Acquiring offline satellite GPS…</string>
+</resources>
