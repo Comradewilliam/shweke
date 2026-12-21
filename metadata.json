@@ -1,6 +1,0 @@
-{
-  "name": "DHARURA",
-  "description": "100% offline Dual SIM emergency SMS and satellite GPS alert app with double-tap safeguard, home screen widget, bilingual English/Swahili UI, alert history, and safe dry-run test mode.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
